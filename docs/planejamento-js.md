@@ -1,8 +1,6 @@
-# Cine GAMA
+# 🎬 Planejamento javascript - Cine GAMA
 
-## Planejamento JavaScript
-
-### Ultima atualização: **09/12/2026**
+📅 **Ultima atualização**: 12/12/2026
 
 | RF | Ação do usuário | Elementos HTML | Lógica pretendida | Recursos JS previstos | Responsável |
 |--|--|--|--|--|--|

@@ -1,6 +1,4 @@
-# Cine GAMA
-
-# Relatório de testes
+# 🎬 Relatório de testes - Cine GAMA
 
 ## Registro dos testes da equipe:
 
@@ -14,11 +12,11 @@
 
 |Teste|Problema|Causa|Correção|Commit|
 |--|--|--|--|--|
-|..|..|..|..|..|
+|T02|Nada acontece ao clicar nos assentos|faltava colocar parametro defer em script, do html|adicionar o parametro defer em script, do html|Atualização do HTML|
 
 ## Reexecução dos testes:
 
 |Teste|Data|Resultado após correção|Situação|
 |--|--|--|--|
-|..|..|..|..|
+|T04|12/12/2026|Assentos disponíveis podem ser selecionados|Aprovado|
 
