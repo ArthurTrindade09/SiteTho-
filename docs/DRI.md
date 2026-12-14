@@ -67,4 +67,5 @@ Por meio da aplicação, o usuário poderá visualizar um mapa de assentos, iden
 | 11/12/2026 | Feito primeiro relatório de testes | Testar os Requerimentos funcionais RF01, RF02 e RF03. |
 | 12/12/2026 | Atualização do relatório de testes | Registrar correção de problema da aplicação do RF02 |
 | 12/12/2026 | Atualização básica do planejamento js e relatório de testes | Padronizar visualmente os documentos do projeto. |
-| 12/12/2026 | Atualização de comentários no script.js | Facilitar a compreensão de código do javascript.
+| 12/12/2026 | Atualização de comentários no script.js | Facilitar a compreensão de código do javascript. |
+| 14/12/2026 | Testes finais e alterações básicas | Conclusão do projeto. |
