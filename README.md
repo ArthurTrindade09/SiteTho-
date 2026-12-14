@@ -37,13 +37,17 @@ O sistema será desenvolvido no contexto de um cinema, permitindo que os usuári
 
 ```text
 Projeto-Final-Web/
-├── README.md
-├── index.html
-├── style.css
-├── script.js
-├── img/
-└── docs/
+├── docs/
     ├── DRI.md
     ├── wireframe.png
     ├── planejamento-js.md
     └── relatorio-testes.md
+├── img/
+    ├── amanhecer.jpg
+    ├── chamas.jpg
+    ├── logo_CINE_GAMA.jpeg
+    └── serpente.jpg
+├── README.md
+├── index.html
+├── script.js
+└── style.css
