@@ -150,6 +150,18 @@ nav a:active {
     gap: 6px;
 }
 
+.fileiras {
+    display: grid;
+    grid-template-columns: 90px repeat(5, 48px) 40px repeat(5, 48px);
+    align-items: center;
+    gap: 6px;
+}
+
+/* Criar o corredor central */
+.fileiras button:nth-of-type(6) {
+    grid-column: 8;
+}
+
 #sala h3 {
     color: #FFFFFF;
     margin: 0;
