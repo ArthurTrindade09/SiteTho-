@@ -175,7 +175,7 @@ nav a:active {
     border: 1px solid #2EB878;
 }
 
-.disponivel, .ocupado{
+.disponivel, .ocupado, .selecionado {
     width: 48px;
     height: 36px;
     padding: 0;
@@ -201,6 +201,17 @@ nav a:active {
 .ocupado:hover, .ocupado:focus {
     background-color: #E50914;
     border-color: #E50914;
+}
+
+.selecionado {
+    background-color: rgb(45, 77, 216);
+    color: #FFFFFF;
+    border: 1px solid rgb(252, 104, 19);
+}
+
+.selecionado:hover, .selecionado:focus {
+    background-color: rgb(35, 62, 180);
+    border-color: rgb(252, 104, 19);
 }
 
 #legendas {
