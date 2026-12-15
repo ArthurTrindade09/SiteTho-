@@ -20,3 +20,14 @@
 |--|--|--|--|
 |T04|12/12/2026|Assentos disponíveis podem ser selecionados|Aprovado|
 
+## Conclusão da equipe:
+
+|Pergunta|Resposta|
+|--|--|
+|Quais foram as principais dificuldades encontradas?|Conciliar a realização do trabalho com as outras disciplinas e o contato com essas linguagens, principalmente o javascript(com o DOM).|
+|Quais problemas foram identificados e corrigidos?|Erro ao clicar nos assentos, que nada acontecia(resolvido ao adicionar o parâmetro defer em script no html) e erro na visualização da cor azul, de selecionado, no css(resovido ao adiconar a classe selecionado no css).|
+|Existem funcionalidades com limitações ou ainda não completamente implementadas?|Sim. A seleção de assentos, que da forma que está atualmente é "compartilhada entre os 3 filmes" e não aparece uma mensagem quando você tenta reservar a sala e ela está lotada.|
+|Oque a equipe aprendeu durante a construção e validação da aplicação?|Principalmente a trabalhar em equipe, utilizar na prática os conceitos aprendidos durante a disciplina e utilizar um repositório compartilhado no github pela primeira vez.|
+
+
+
