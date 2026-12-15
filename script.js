@@ -60,7 +60,7 @@ const desenho = [
   "afffffakklllllajlllljjallllkkafffffa....", 
   "aggfffakkkklllajkkkkjjalllkkkafffgga.....", 
   "agggggakkkllllajkkkkjjalllkkkaggggga..", 
-  "afggggaaklllllaallkkaaallllaagggggfa......", 
+  "afggggaaklllllaallkkaaallllkaaggggfa......", 
   ".afgggaaaaaaaaaallllaaaaaaaaaagggfa..", 
   "..afgfaaaaaaaakkllllkkaaaaaaaafgfa....", 
   "...aaaaakkkkkkkkkkkkkkkkkkkkaaaaa.....", 
