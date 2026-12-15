@@ -8,8 +8,6 @@ const valorTotal = document.getElementById('valor_total');
 const confirmarReserva = document.getElementById('confirmar_reserva');
 const valorIngresso = 20.00;
 
-// 1. DESENHO DA PIXEL ART (36 colunas x 70 linhas)
-// '.' = Verde (disponivel) | 'X' = Vermelho (ocupado) | 'O' = Azul (selecionado)
 const desenho = [
   ".................................", 
   "..............aaaaaaaa...........", 
@@ -39,104 +37,88 @@ const desenho = [
   "...agghgggjjaajggggggjaajjaggegga....", 
   "....aghggggjeeggggggggeejgggghga", 
   ".....aahggggggggfggfgggggggghaa.....", 
-  "......ahhggggffffffffffgggghha.......",
-  "......ahhhgghhhhhhhhhhhhgghhha",
-  ".......aahhhhhfgjjjjgfhhhhhaa........",
-  "........ahhhhhggjjjjgghhhhha.........",
-  "........aaahhhgggbbggghhhaaa..........",
-  "........aakaahbffbbffbhaakaa......",
-  "......aaaakkkaaaaaaaaaakkkaaaa.......",
-  ".....akkkkkkkajjjkkkjjakkjkkkka......",
-  ".....akllllkkajjjllljjakkjlllka........",
-  "....alllllllkajlllllljajjjjjllla.....",
-  "....allllllllajlllllljajjjjjllla.......",
-  "...akllalllllajjjkkkjjaljjllallka......",
-  "...alllalllllajjjkkkjjaljjllallla......",
-  "..aklllallllllajlllljjalllllalllka",
-  "..aklllallllllajlllljjalllllalllka...............",
-  ".aklllkallllllajlllljjalllllaklllka...",
-  ".aklllkallllllajlllljjalllllaklllka..",
-  ".alllkkallllllajlllljjalllllakkllla...",
-  ".alllkkallllllajlllljjalllllakkllla...",
-  "aaaaaaaaklllllajlllljjallllkaaaaaaa...",
-  "afffffakklllllajlllljjallllkkafffffa....",
-  "aggfffakkkklllajkkkkjjalllkkkkafffgga.....",
-  "agggggakkkllllajkkkkjjalllkkkaggggga..",
-  "afggggaaklllllaallkkaaallllaagggggfa......",
-  ".afgggaaaaaaaaaallllaaaaaaaaaagggfa..",
-  "..afgfaaaaaaaakkllllkkaaaaaaaafgfa....",
-  "...aaaaakkkkkkkkkkkkkkkkkkkkaaaaa.....",
-  ".......akkkkkkkkkkkkkkkkkkkka.....",
-  ".......akkllllkkaaaakkllllkka........",
-  ".......aklllllkkaaaakklllllka.........",
-  ".......allllllllaaaalllllllla.........",
-  ".......alllllllla..alllllllla......",
-  ".......alllllllla..alllllllla......",
-  ".......akllllllla..alllllllka.....",
-  "........aklllllka..aklllllka......",
-  "........aaaaaaaaa..aaaaaaaaa.",
-  ".......aaaaaaaaaa..aaaaaaaaaa......",
-  "......aakllkkaaaa..aaaakkllkaa........",
-  "......aakllkkkaaa  aaakkkllkaa........",
-  "...   aaaakkkaaa.  .aaakkkkaaa........",
-  "...   aaaaaaaaa..  ..aaaaaaaaa.........",
-  "...   .aaaaaaa...  ...aaaaaaa.........",
+  "......ahhggggffffffffffgggghha.......", 
+  "......ahhhgghhhhhhhhhhhhgghhha", 
+  ".......aahhhhhfgjjjjgfhhhhhaa........", 
+  "........ahhhhhggjjjjgghhhhha.........", 
+  "........aaahhhgggbbggghhhaaa..........", 
+  "........aakaahbffbbffbhaakaa......", 
+  "......aaaakkkaaaaaaaaaakkkaaaa.......", 
+  ".....akkkkkkkajjjkkkjjakkjkkkka......", 
+  ".....akllllkkajjjllljjakkjlllka........", 
+  "....alllllllkajlllllljajjjjjllla.....", 
+  "....allllllllajlllllljajjjjjllla.......", 
+  "...akllalllllajjjkkkjjaljjllallka......", 
+  "...alllalllllajjjkkkjjaljjllallla......", 
+  "..aklllallllllajlllljjalllllalllka.....", 
+  "..aklllallllllajlllljjalllllalllka....", 
+  ".aklllkallllllajlllljjalllllaklllka...", 
+  ".aklllkallllllajlllljjalllllaklllka..", 
+  ".alllkkallllllajlllljjalllllakkllla...", 
+  ".alllkkallllllajlllljjalllllakkllla...", 
+  "aaaaaaaaklllllajlllljjallllkaaaaaaa...", 
+  "afffffakklllllajlllljjallllkkafffffa....", 
+  "aggfffakkkklllajkkkkjjalllkkkafffgga.....", 
+  "agggggakkkllllajkkkkjjalllkkkaggggga..", 
+  "afggggaaklllllaallkkaaallllaagggggfa......", 
+  ".afgggaaaaaaaaaallllaaaaaaaaaagggfa..", 
+  "..afgfaaaaaaaakkllllkkaaaaaaaafgfa....", 
+  "...aaaaakkkkkkkkkkkkkkkkkkkkaaaaa.....", 
+  ".......akkkkkkkkkkkkkkkkkkkka.....", 
+  ".......akkllllkkaaaakkllllkka........", 
+  ".......aklllllkkaaaakklllllka.........", 
+  ".......allllllllaaaalllllllla.........", 
+  ".......alllllllla..alllllllla......", 
+  ".......alllllllla..alllllllla......", 
+  ".......akllllllla..alllllllka.....", 
+  "........aklllllka..aklllllka......", 
+  "........aaaaaaaaa..aaaaaaaaa.", 
+  ".......aaaaaaaaaa..aaaaaaaaaa......", 
+  "......aakllkkaaaa..aaaakkllkaa........", 
+  "......aakllkkkaaa  aaakkkllkaa........", 
+  "...   aaaakkkaaa.  .aaakkkkaaa........", 
+  "...   aaaaaaaaa..  ..aaaaaaaaa.........", 
+  "...   .aaaaaaa...  ...aaaaaaa.........", 
 ];
 
-// Completa automaticamente com linhas verdes até dar 70 linhas
 while (desenho.length < 70) {
-  desenho.push(".".repeat(36));
+  desenho.push(".".repeat(38));
 }
 
-// Limpa o HTML antigo da sala e gera os 2.520 botões-pixel
 sala.innerHTML = "";
 
 desenho.forEach((linha, indexLinha) => {
-  const linhaAjustada = linha.padEnd(36, ".").slice(0, 36);
+  const linhaAjustada = linha.padEnd(38, ".").slice(0, 38);
+
+  // Cria o nome da fileira na primeira coluna (Fileira 01 até Fileira 70)
+  const labelFileira = document.createElement("span");
+  labelFileira.className = "nome-fileira";
+  labelFileira.textContent = `Fileira ${String(indexLinha + 1).padStart(2, "0")}`;
+  sala.appendChild(labelFileira);
 
   linhaAjustada.split("").forEach((pixel, indexColuna) => {
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.dataset.assento = `L${indexLinha + 1}-C${indexColuna + 1}`;
 
-    if (pixel === "a") {
-      btn.className = "preto";     
-    } else if (pixel === "b") {
-      btn.className = "m1"; 
-    } else if (pixel === "c") {
-      btn.className = "m2";
-    } else if (pixel === "d") {
-      btn.className = "m3"; 
-    } 
-    else if (pixel === "e") {
-      btn.className = "b1";
-    }  
-    else if (pixel === "f") {
-      btn.className = "b2";
-    }  
-    else if (pixel === "g") {
-      btn.className = "b3";
-    }  
-        else if (pixel === "h") {
-      btn.className = "b4";
-    }  
-            else if (pixel === "i") {
-      btn.className = "o1";
-    }  
-            else if (pixel === "j") {
-      btn.className = "o2";
-    }  
-    else if (pixel === "k") {
-      btn.className = "p1";
-    }  
-    else if (pixel === "l") {
-      btn.className = "p2";
-    }  
-    else {
-      btn.className = "disponivel";  // Verde
-    }
+    const codigoAssento = `F${indexLinha + 1}-${String(indexColuna + 1).padStart(2, "0")}`;
+    btn.dataset.assento = codigoAssento;
+    btn.textContent = codigoAssento;
+    btn.title = `Fileira ${indexLinha + 1} - Assento ${indexColuna + 1}`;
 
-    // Conecta o clique de cada botão gerado
+    if (pixel === "a") btn.className = "preto";
+    else if (pixel === "b") btn.className = "m1";
+    else if (pixel === "c") btn.className = "m2";
+    else if (pixel === "d") btn.className = "m3";
+    else if (pixel === "e") btn.className = "b1";
+    else if (pixel === "f") btn.className = "b2";
+    else if (pixel === "g") btn.className = "b3";
+    else if (pixel === "h") btn.className = "b4";
+    else if (pixel === "i") btn.className = "o1";
+    else if (pixel === "j") btn.className = "o2";
+    else if (pixel === "k") btn.className = "p1";
+    else if (pixel === "l") btn.className = "p2";
+    else btn.className = "disponivel";
+
     btn.addEventListener('click', () => {
       SelecionarAssento(btn);
     });
@@ -145,26 +127,19 @@ desenho.forEach((linha, indexLinha) => {
   });
 });
 
-// 2. FUNÇÕES DO SISTEMA DE RESERVA
 filmes.forEach((filme) => {
   filme.addEventListener('click', () => {
-    SelecionarFilme(filme);
+    const nomeFilme = filme.closest('.filmes').dataset.filme;
+    filmeSelecionados.textContent = nomeFilme;
   });
 });
 
-confirmarReserva.addEventListener('click', () => {
-  ConfirmarReserva();
-});
-
 function SelecionarAssento(botao) {
-  // Não deixa clicar em assento ocupado (vermelho)
-  if (botao.classList.contains('ocupado')) {
-    return;
-  }
+  if (botao.classList.contains('ocupado')) return;
 
   if (botao.classList.contains('disponivel')) {
     botao.classList.replace('disponivel', 'selecionado');
-  } else {
+  } else if (botao.classList.contains('selecionado')) {
     botao.classList.replace('selecionado', 'disponivel');
   }
 
@@ -172,13 +147,7 @@ function SelecionarAssento(botao) {
   CalcularValor();
 }
 
-function SelecionarFilme(filme) {
-  const nomeFilme = filme.closest('.filmes').dataset.filme;
-  filmeSelecionados.textContent = nomeFilme;
-}
-
 function Contarassentos() {
-  // Busca direto dentro de #sala
   const selecionar = document.querySelectorAll('#sala button.selecionado');
   quantidadeAssentos.textContent = selecionar.length;
 }
@@ -193,7 +162,7 @@ function CalcularValor() {
   });
 }
 
-function ConfirmarReserva() {
+confirmarReserva.addEventListener('click', () => {
   const selecionar = document.querySelectorAll('#sala button.selecionado');
 
   if (filmeSelecionados.textContent === 'Nenhum') {
@@ -219,8 +188,7 @@ function ConfirmarReserva() {
 
   Contarassentos();
   CalcularValor();
-}
+});
 
-// Atualiza o contador logo ao carregar a página (para contar os 'O' do desenho)
 Contarassentos();
 CalcularValor();
